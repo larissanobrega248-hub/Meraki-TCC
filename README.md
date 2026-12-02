@@ -58,7 +58,7 @@ Os espaços serão organizados em cinco interesses de lazer:
  
 ## 5. Documentação
  
-- [Texto final]()
+- [Texto final](https://github.com/larissanobrega248-hub/Meraki-TCC/blob/main/TCC_Meraki.pdf)
 - [Site disponível](https://merakipinhais.site.je/)
    
 ---
