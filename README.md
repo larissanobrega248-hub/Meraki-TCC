@@ -60,6 +60,7 @@ Os espaços serão organizados em cinco interesses de lazer:
  
 - [Texto final](https://github.com/larissanobrega248-hub/Meraki-TCC/blob/main/TCC_Meraki.pdf)
 - [Site disponível](https://merakipinhais.site.je/)
+- [Protótipo navegável](https://www.figma.com/proto/g9J4QflhBLjq3fJeYrUF97/Meraki-TCC?node-id=3316-606&starting-point-node-id=3316%3A606&t=Yz0uvkHhujVAF1fa-1)
    
 ---
  
